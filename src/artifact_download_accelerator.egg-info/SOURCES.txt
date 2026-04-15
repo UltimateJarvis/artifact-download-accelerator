@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/artifact_download_accelerator/__init__.py
+src/artifact_download_accelerator/cli.py
+src/artifact_download_accelerator/download.py
+src/artifact_download_accelerator/http.py
+src/artifact_download_accelerator/state.py
+src/artifact_download_accelerator.egg-info/PKG-INFO
+src/artifact_download_accelerator.egg-info/SOURCES.txt
+src/artifact_download_accelerator.egg-info/dependency_links.txt
+src/artifact_download_accelerator.egg-info/entry_points.txt
+src/artifact_download_accelerator.egg-info/top_level.txt

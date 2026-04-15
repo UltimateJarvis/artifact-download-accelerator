@@ -1,0 +1,2 @@
+[console_scripts]
+artifact = artifact_download_accelerator.cli:main
